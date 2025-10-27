@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Strength Plan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #ff6b35;
+      --bg-light: #f7f7f7;
+      --card-light: #fff;
+      --text-light: #222;
+      --bg-dark: #121212;
+      --card-dark: #1e1e1e;
+      --text-dark: #eee;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: var(--bg-light);
+      color: var(--text-light);
+      transition: background 0.3s, color 0.3s;
+    }
+    @media (prefers-color-scheme: dark) {
+      body {
+        background: var(--bg-dark);
+        color: var(--text-dark);
+      }
+      details summary {
+        background: var(--card-dark);
+        color: var(--text-dark);
+      }
+      table, th, td {
+        background: var(--card-dark);
+        color: var(--text-dark);
+      }
+    }
+    header {
+      text-align: center;
+      background: var(--accent);
+      color: #fff;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    h1 { margin: 0; font-size: 1.6rem; }
+    details {
+      margin: 1rem;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      background: var(--card-light);
+      transition: all 0.3s;
+    }
+    details summary {
+      padding: 1rem;
+      background: var(--accent);
+      color: #fff;
+      cursor: pointer;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    th, td { padding: 0.75rem 1rem; border-bottom: 1px solid rgba(0,0,0,0.1); }
+    th { background: rgba(0,0,0,0.05); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.05em; }
+    a.btn { display: inline-block; background: var(--accent); color: #fff !important; padding: 0.4rem 0.8rem; border-radius: 6px; text-decoration: none; font-size: 0.85rem; }
+    a.btn:hover { opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <header><h1>My Strength Plan</h1></header>
+
+  <!-- Gym Day 1 -->
+  <details open>
+    <summary>🏋️‍♂️ Gym Day 1 – Upper Body Strength</summary>
+    <table>
+      <tr><th>Exercise</th><th>Sets</th><th>Reps</th><th>Rest</th><th>Video</th></tr>
+      <tr><td>Incline Dumbbell Press</td><td>4</td><td>8</td><td>90s</td><td><a class="btn" href="https://www.youtube.com/watch?v=hChjZQhX1Ls" target="_blank">Watch</a></td></tr>
+      <tr><td>Lat Pulldown / Pull-ups</td><td>4</td><td>8–10</td><td>90s</td><td><a class="btn" href="https://www.youtube.com/watch?v=CAwf7n6Luuc" target="_blank">Watch</a></td></tr>
+      <tr><td>Overhead Dumbbell Press</td><td>3</td><td>10</td><td>60s</td><td><a class="btn" href="https://www.youtube.com/watch?v=B-aVuyhvLHU" target="_blank">Watch</a></td></tr>
+      <tr><td>Dumbbell Row</td><td>3</td><td>10</td><td>60s</td><td><a class="btn" href="https://www.youtube.com/watch?v=roCP6wCXPqo" target="_blank">Watch</a></td></tr>
+      <tr><td>Dumbbell Curl → Triceps Extension</td><td>3</td><td>12 each</td><td>30s</td><td><a class="btn" href="https://www.youtube.com/watch?v=ykJmrZ5v0Oo" target="_blank">Curls</a> / <a class="btn" href="https://www.youtube.com/watch?v=vB5OHsJ3EME" target="_blank">Triceps</a></td></tr>
+      <tr><td>Face Pull / Band Pull-Apart</td><td>3</td><td>15</td><td>30s</td><td><a class="btn" href="https://www.youtube.com/watch?v=rep-qVOkqgk" target="_blank">Watch</a></td></tr>
+    </table>
+  </details>
+
+  <!-- Gym Day 2 -->
+  <details>
+    <summary>🦵 Gym Day 2 – Lower Body + Posterior Chain</summary>
+    <table>
+      <tr><th>Exercise</th><th>Sets</th><th>Reps</th><th>Rest</th><th>Video</th></tr>
+      <tr><td>Goblet Squat</td><td>4</td><td>8–10</td><td>90s</td><td><a class="btn" href="https://www.youtube.com/watch?v=6xwYpK5l9z8" target="_blank">Watch</a></td></tr>
+      <tr><td>Romanian Deadlift (Dumbbells)</td><td>4</td><td>8</td><td>90s</td><td><a class="btn" href="https://www.youtube.com/watch?v=hQgFixeXdZo" target="_blank">Watch</a></td></tr>
+      <tr><td>Bulgarian Split Squat</td><td>3</td><td>10/leg</td><td>60s</td><td><a class="btn" href="https://www.youtube.com/watch?v=2C-uNgKwPLE" target="_blank">Watch</a></td></tr>
+      <tr><td>Hip Thrust / Glute Bridge</td><td>3</td><td>15</td><td>45s</td><td><a class="btn" href="https://www.youtube.com/watch?v=LM8XHLYJoYs" target="_blank">Watch</a></td></tr>
+      <tr><td>Standing Calf Raise</td><td>3</td><td>15</td><td>30s</td><td><a class="btn" href="https://www.youtube.com/watch?v=YMmgqO8Jo-k" target="_blank">Watch</a></td></tr>
+      <tr><td>Plank + Side Plank</td><td>3</td><td>45s</td><td>—</td><td><a class="btn" href="https://www.youtube.com/watch?v=pSHjTRCQxIw" target="_blank">Front</a> / <a class="btn" href="https://www.youtube.com/watch?v=K2VljzCC16g" target="_blank">Side</a></td></tr>
+    </table>
+  </details>
+
+  <!-- Home Day A -->
+  <details>
+    <summary>🏠 Home Day A – Bodyweight Strength</summary>
+    <table>
+      <tr><th>Exercise</th><th>Sets</th><th>Reps</th><th>Rest</th><th>Video</th></tr>
+      <tr><td>Pull-ups / Assisted Pull-ups</td><td>4</td><td>AMRAP</td><td>90s</td><td><a class="btn" href="https://www.youtube.com/watch?v=eGo4IYlbE5g" target="_blank">Watch</a></td></tr>
+      <tr><td>Push-ups</td><td>4</td><td>15</td><td>60s</td><td><a class="btn" href="https://www.youtube.com/watch?v=_l3ySVKYVJ8" target="_blank">Watch</a></td></tr>
+      <tr><td>Split Squat</td><td>3</td><td>10/leg</td><td>60s</td><td><a class="btn" href="https://www.youtube.com/watch?v=2C-uNgKwPLE" target="_blank">Watch</a></td></tr>
+      <tr><td>Glute Bridge</td><td>3</td><td>20</td><td>45s</td><td><a class="btn" href="https://www.youtube.com/watch?v=wPM8icPu6H8" target="_blank">Watch</a></td></tr>
+      <tr><td>Plank / Dead Bug</td><td>3</td><td>45s</td><td>—</td><td><a class="btn" href="https://www.youtube.com/watch?v=pSHjTRCQxIw" target="_blank">Plank</a> / <a class="btn" href="https://www.youtube.com/watch?v=QF0BQS2W80k" target="_blank">Dead Bug</a></td></tr>
+    </table>
+  </details>
+
+  <!-- Home Day B -->
+  <details>
+    <summary>🧘 Home Day B – Core + Mobility</summary>
+    <table>
+      <tr><th>Exercise</th><th>Sets</th><th>Reps</th><th>Rest</th><th>Video</th></tr>
+      <tr><td>Cat–Cow + Child’s Pose</td><td>—</td><td>2 min</td><td>—</td><td><a class="btn" href="https://www.youtube.com/watch?v=w0xRJt8rcYk" target="_blank">Cat–Cow</a> / <a class="btn" href="https://www.youtube.com/watch?v=qbKz6jOa6xY" target="_blank">Child’s Pose</a></td></tr>
+      <tr><td>Bird-Dog</td><td>3</td><td>10/side</td><td>—</td><td><a class="btn" href="https://www.youtube.com/watch?v=vK3Z3fEQUd0" target="_blank">Watch</a></td></tr>
+      <tr><td>Side Plank + Hip Lift</td><td>3</td><td>30s each</td><td>—</td><td><a class="btn" href="https://www.youtube.com/watch?v=K2VljzCC16g" target="_blank">Watch</a></td></tr>
+      <tr><td>Wall Angels</td><td>3</td><td>10</td><td>—</td><td><a class="btn" href="https://www.youtube.com/watch?v=R3cEDeYN0bk" target="_blank">Watch</a></td></tr>
+      <tr><td>Hanging Knee Raises</td><td>3</td><td>12</td><td>—</td><td><a class="btn" href="https://www.youtube.com/watch?v=3qlRNlfvEHs" target="_blank">Watch</a></td></tr>
+    </table>
+  </details>
+</body>
+</html>
